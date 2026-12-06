@@ -2,7 +2,7 @@
 
 <img src="https://files.catbox.moe/e725tp.png" width="400px">
 
-i love my [wife](https://github.com/d9gtier)
+i love my [wife](https://github.com/ellsworId)
 
 minor  ・  intp  ・  gmt +8  ・  filipino
 
